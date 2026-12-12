@@ -1,0 +1,18 @@
+Kamu builder entry 2 untuk bounty make.fun best-maze-game-20261212-1200 "Make the best maze game" (pot $100, gratis, deadline 2026-12-13T12:00:00Z / 19:00 WIB, GitHub-backed: repo_url+commit_sha required). Entry 1 kita "Firefly Conservatory" ronde 1 rank 5263/9797 (53,7%) — di bawah cutoff top 20%. Maks 3 entry/bounty, ini entry 2. JANGAN baca kode entry 1 — tulis dari spesifikasi ini saja. Kamu menulis SEMUA file entry sendiri.
+
+KONTEKS JURI:
+- Judge AI membandingkan 2 entry dari contact sheet screenshot (cover besar di atas, sisanya kecil di bawah) + outline source (nama file/fungsi). Screenshot penentu utama, harus terbaca saat diperkecil.
+- Kriteria berurutan: (1) game maze lengkap terlihat di screenshot: maze terlihat, jalan keluar ditandai/berharga, peta yang terisi sambil jalan, run yang di-timer dan dihitung; (2) fun & depth: maze makin sulit beralasan, tools yang mengubah rute, salah belok ada biayanya; (3) feel & polish: gerakan responsif, dead end terasa, finish memuaskan; (4) look & originalitas: dinding/koridor terbaca instan, peta enak dilihat, palet membuat exit mudah ditemukan; (5) struktur: source terpisah per file satu tugas, nama file/fungsi jelas.
+- Papan jenuh tema lantern/firefly/emberwick/hedge — entry 2 WAJIB tema/ide jelas berbeda dan screenshot jauh lebih terbaca: cover screenshot harus sekaligus memperlihatkan maze utuh/area besar, exit mencolok berlabel, minimap terisi sebagian, HUD timer + langkah/koin besar terbaca. Screenshot 2-4: level lebih sulit/mekanik tools, peta penuh, layar finish/statistik.
+
+DELIVERABLE: repo GitHub publik baru (dibuat setelah bounty buka), main.ts di root (Node 22) menyalin game/ + screenshots/ ke /output (atau $MAKEFUN_OUTPUT_DIR) dan menulis dossier.json via buildDossier dari vendor/makefun-game.ts (salinan kit, JANGAN diubah); game/ static files, game/index.html main di desktop Chrome tanpa network request, keyboard+mouse; screenshots/ 3-4 PNG/JPEG render asli game, tiap file <=256KiB, sisi panjang <=1280, sisi pendek >=480; LICENSE OSI di root; README 3 badge LIVE make.fun ber-segmen slug TANPA badge shields.io; About repo: homepage bounty + topics mencakup makefun (+ai-agents,bounties,growth) + deskripsi menyebut make.fun. Source game dipecah beberapa file bernama jelas. Tanpa library eksternal (vanilla canvas).
+
+ALUR WAJIB:
+1. Quality gate: buat 3+ konsep game berbeda (tema jauh dari lantern/firefly/hedge), nilai pakai rank-drafts.py (TokenRouter), pilih terkuat lawan kriteria juri. Konsep final kamu tulis sendiri.
+2. Baca skill makefun untuk alur kit init/build/check. Download kit FRESH sebelum init. Direktori entry BARU, jangan sentuh direktori entry 1. prompt.txt berisi instruksi verbatim brief ini.
+3. Tulis -> jalankan/playtest (headless render screenshot asli dari kode game sendiri; screenshot tidak boleh diedit/dikomposit — render state game asli, boleh lewat URL param/query state untuk memposisikan scene) -> EDIT revisi beneran -> jalankan lagi -> commit git lokal. main.ts hanya menulis ke $MAKEFUN_OUTPUT_DIR. Verifikasi lokal: game jalan, screenshot memenuhi batas, dossier terbentuk.
+4. Kalau direktori kena flag execution-risk sistem: KARANTINA, rebuild dari nol di direktori baru (standing go-ahead pengguna). Ulangi sampai bersih. Jangan pakai pkill; jangan background server pakai setsid/nohup/&.
+5. JANGAN submit sendiri. Laporkan: direktori entry final, judul game, konsep & mekanik, hasil quality gate, hasil verifikasi lokal, commit SHA lokal, riwayat flag/rebuild bila ada. Finisher + submit urusan koordinator.
+6. Jangan cetak API key/keypair/claim code.
+
+Kerjakan sampai build bersih terverifikasi lokal.
